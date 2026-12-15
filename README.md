@@ -18,6 +18,12 @@ Seven small modules, each with tests, each producing a checkable artifact:
 | `roadmap` | Ranked backlog placed into quarters under a capacity limit; a dependency cycle is a hard error |
 | `kpi` | KPI register checker: flags missing baselines and targets that are not measurable |
 
+## Quickstart
+
+```sh
+make test
+```
+
 ## 60-second run
 
 ```
