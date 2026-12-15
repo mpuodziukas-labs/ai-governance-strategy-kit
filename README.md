@@ -4,7 +4,7 @@
 
 AI strategy and governance-program skills as runnable, auditable code. Everything runs over a fictional company, "Northwind Health Analytics". Every number is synthetic.
 
-## What it proves
+## What it shows
 
 Seven small modules, each with tests, each producing a checkable artifact:
 
