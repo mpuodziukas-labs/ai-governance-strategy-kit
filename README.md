@@ -2,6 +2,25 @@
 
 [![CI](https://github.com/mpuodziukas-labs/ai-governance-strategy-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/mpuodziukas-labs/ai-governance-strategy-kit/actions/workflows/ci.yml)
 
+<!-- if-then:begin sha=3a809751 -->
+Refuses a governance report when a high-risk AI system has no human oversight recorded.
+
+| if | then | expect |
+|---|---|---|
+| you want to see a planted blank oversight field on SYS-01 stop the report generator | run `bash scripts/planted-demo.sh` | exit 1, last lines below |
+
+```text
+data invalid:
+SYS-01: high system needs human_oversight
+```
+
+| caught | limit |
+|---|---|
+| data invalid: SYS-01 high system needs human_oversight | Scores and maturity levels are self-assessed inputs; the code checks consistency and evidence, not truth. |
+
+Exit 1 here is the gate holding this repo's own planted cases. It does not grade any other result.
+<!-- if-then:end -->
+
 AI strategy and governance-program skills as runnable, auditable code. Everything runs over a fictional company, "Northwind Health Analytics". Every number is synthetic.
 
 ## What it shows
